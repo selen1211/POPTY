@@ -3,7 +3,7 @@ var i = e(n()),
   a = `/assets/robinhood-char-CFsCa_sf.png`,
   o = t(),
   s = `0xComingSoon`,
-  c = `0xf2128ea369a5b7752ce6260fe929eb5b03d7b034`,
+  c = `0xComingSoon`,
   l = `0xb6B467de3Eb377197a7cB63440A012a9b319cbd9`,
   u = `0x0Bd7D308f8E1639FAb988df18A8011f41EAcAD73`,
   d = `https://dexscreener.com/robinhood/${c}`,
@@ -161,151 +161,7 @@ function D() {
       sub: `$GOAT`,
     },
   ];
-  return (0, o.jsxs)(`div`, {
-    children: [
-      (0, o.jsxs)(`div`, {
-        className: `grid grid-cols-[minmax(0,1fr)_auto] items-end gap-3 sm:flex sm:flex-wrap sm:justify-between`,
-        children: [
-          (0, o.jsxs)(`div`, {
-            className: `min-w-0`,
-            children: [
-              (0, o.jsx)(`span`, {
-                className: `rh-chip`,
-                children: `● Live from Blockscout`,
-              }),
-              (0, o.jsx)(`h2`, {
-                className: `mt-3 font-display text-4xl md:text-5xl`,
-                children: `Donation Tracker`,
-              }),
-              (0, o.jsx)(`p`, {
-                className: `mt-2 max-w-2xl`,
-                children: `Every trade sends fees straight to poptye's wallet. Watch it grow in real time.`,
-              }),
-            ],
-          }),
-          (0, o.jsxs)(`div`, {
-            className: `flex shrink-0 items-center gap-2 text-xs font-bold`,
-            children: [
-              (0, o.jsx)(`span`, {
-                className: `h-2 w-2 rounded-full ${
-                  n ? `bg-accent animate-pulse` : `bg-emerald-500`
-                }`,
-              }),
-              n ? `SYNCING…` : `LIVE`,
-            ],
-          }),
-        ],
-      }),
-      (0, o.jsx)(`div`, {
-        className: `mt-6 brutal-card p-6 bg-rh/20`,
-        children: (0, o.jsxs)(`div`, {
-          className: `grid grid-cols-1 sm:grid-cols-[minmax(0,1fr)_auto] gap-4 items-center`,
-          children: [
-            (0, o.jsxs)(`div`, {
-              className: `min-w-0`,
-              children: [
-                (0, o.jsx)(`div`, {
-                  className: `text-xs uppercase font-bold tracking-widest text-muted-foreground`,
-                  children: `Total Donated Value (ETH + GOAT)`,
-                }),
-                (0, o.jsxs)(`div`, {
-                  className: `mt-1 font-display text-4xl md:text-6xl break-all`,
-                  children: [`$`, e ? E(e.usdValue + e.goatUsdValue, 2) : `—`],
-                }),
-                (0, o.jsx)(`div`, {
-                  className: `mt-1 text-sm`,
-                  children: e
-                    ? `${E(e.ethBalance, 2)} ETH + ${E(e.goatBalance, 0)} GOAT`
-                    : `loading…`,
-                }),
-              ],
-            }),
-            (0, o.jsxs)(`div`, {
-              className: `brutal-card bg-background p-4 shrink-0 min-w-0`,
-              children: [
-                (0, o.jsx)(`div`, {
-                  className: `text-[10px] uppercase font-bold tracking-widest text-muted-foreground`,
-                  children: `$GOAT Price`,
-                }),
-                (0, o.jsxs)(`div`, {
-                  className: `mt-1 font-mono text-lg break-all`,
-                  children: [
-                    `$`,
-                    e?.goatPriceUsd ? e.goatPriceUsd.toPrecision(4) : `—`,
-                  ],
-                }),
-                e?.priceChange24h != null &&
-                  (0, o.jsxs)(`div`, {
-                    className: `mt-1 text-xs font-bold ${
-                      e.priceChange24h >= 0
-                        ? `text-[color:var(--rh)]`
-                        : `text-accent`
-                    }`,
-                    children: [
-                      e.priceChange24h >= 0 ? `▲` : `▼`,
-                      ` `,
-                      e.priceChange24h.toFixed(2),
-                      `% 24h`,
-                    ],
-                  }),
-              ],
-            }),
-          ],
-        }),
-      }),
-      (0, o.jsx)(`div`, {
-        className: `mt-6 grid grid-cols-2 lg:grid-cols-4 gap-3 sm:gap-5`,
-        children: d.map((e) =>
-          (0, o.jsxs)(
-            `div`,
-            {
-              className: `brutal-card p-4 sm:p-6 min-w-0`,
-              children: [
-                (0, o.jsx)(`div`, {
-                  className: `text-[10px] sm:text-xs uppercase font-bold tracking-widest text-muted-foreground`,
-                  children: e.label,
-                }),
-                (0, o.jsx)(`div`, {
-                  className: `mt-2 font-display text-2xl sm:text-3xl md:text-4xl break-all`,
-                  children: e.value,
-                }),
-                e.sub &&
-                  (0, o.jsx)(`div`, {
-                    className: `mt-1 text-xs sm:text-sm break-all`,
-                    children: e.sub,
-                  }),
-              ],
-            },
-            e.label
-          )
-        ),
-      }),
-      a &&
-        (0, o.jsx)(`p`, {
-          className: `mt-4 text-sm text-accent font-bold`,
-          children: a,
-        }),
-      (0, o.jsxs)(`div`, {
-        className: `mt-6 flex flex-wrap gap-3`,
-        children: [
-          (0, o.jsx)(`a`, {
-            href: y,
-            target: `_blank`,
-            rel: `noreferrer`,
-            className: `brutal-btn-rh brutal-btn-hover px-5 py-3`,
-            children: `View Wallet on Blockscout ↗`,
-          }),
-          (0, o.jsx)(`a`, {
-            href: b,
-            target: `_blank`,
-            rel: `noreferrer`,
-            className: `brutal-btn brutal-btn-hover px-5 py-3 bg-background`,
-            children: `View Token ↗`,
-          }),
-        ],
-      }),
-    ],
-  });
+  
 }
 function O() {
   return (0, o.jsxs)(`div`, {
@@ -474,13 +330,7 @@ function k() {
                       className: `brutal-btn-rh brutal-btn-hover px-6 py-3`,
                       children: `BUY $GOAT on Uniswap ↗`,
                     }),
-                    (0, o.jsx)(`a`, {
-                      href: _,
-                      target: `_blank`,
-                      rel: `noreferrer`,
-                      className: `brutal-btn brutal-btn-hover px-6 py-3 bg-background`,
-                      children: `Telegram`,
-                    }),
+
                   ],
                 }),
                 (0, o.jsxs)(`div`, {
@@ -552,14 +402,7 @@ function k() {
         className: `mx-auto max-w-7xl px-4 py-20`,
         children: (0, o.jsx)(O, {}),
       }),
-      (0, o.jsx)(`section`, {
-        id: `donations`,
-        className: `border-y-[3px] border-ink bg-goat/40`,
-        children: (0, o.jsx)(`div`, {
-          className: `mx-auto max-w-7xl px-4 py-20`,
-          children: (0, o.jsx)(D, {}),
-        }),
-      }),
+
       (0, o.jsxs)(`section`, {
         id: `about`,
         className: `relative mx-auto max-w-7xl px-4 py-20`,
@@ -842,13 +685,6 @@ function k() {
                 children: `Buy on Uniswap ↗`,
               }),
               (0, o.jsx)(`a`, {
-                href: m,
-                target: `_blank`,
-                rel: `noreferrer`,
-                className: `brutal-btn brutal-btn-hover px-6 py-3 bg-background`,
-                children: `Sell on Uniswap ↗`,
-              }),
-              (0, o.jsx)(`a`, {
                 href: d,
                 target: `_blank`,
                 rel: `noreferrer`,
@@ -1014,13 +850,7 @@ function k() {
                       className: `brutal-btn brutal-btn-hover bg-background px-4 py-2 text-sm`,
                       children: `X`,
                     }),
-                    (0, o.jsx)(`a`, {
-                      href: _,
-                      target: `_blank`,
-                      rel: `noreferrer`,
-                      className: `brutal-btn brutal-btn-hover bg-background px-4 py-2 text-sm`,
-                      children: `Telegram`,
-                    }),
+
                     (0, o.jsx)(`a`, {
                       href: d,
                       target: `_blank`,
@@ -1035,13 +865,7 @@ function k() {
                       className: `brutal-btn brutal-btn-hover bg-background px-4 py-2 text-sm`,
                       children: `Uniswap`,
                     }),
-                    (0, o.jsx)(`a`, {
-                      href: y,
-                      target: `_blank`,
-                      rel: `noreferrer`,
-                      className: `brutal-btn brutal-btn-hover bg-background px-4 py-2 text-sm`,
-                      children: `Blockscout`,
-                    }),
+
                   ],
                 }),
               ],
